@@ -9,6 +9,12 @@ Story Script began with the intention of creating a scriptable dialogue system t
 > This is also an alert<br />
 > [/]
 
+#### Nested Tags are not
+> [alert]<br />
+> This will generate an error in the plugin! <br />
+> [dialogue] This tag shouldn't be here! [/] <br />
+> [/]
+
 
 # Tag Descriptions
 ### [alert] ... [/]
