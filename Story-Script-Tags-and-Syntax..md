@@ -1,7 +1,13 @@
 # Syntax
 Story Script began with the intention of creating a scriptable dialogue system that read something like a screenplay. Of course, with branching dialogue it's never so simple, but the syntax is at least succint:
+
 #### Tags are wrapped in brackets [] and end with [/]
 > [alert] This is an alert [/]
+
+#### Multiple Lines are allowed
+> [alert]
+>         This is also an alert
+> [/]
 
 # Tag Descriptions
 ### [alert] ... [/]
