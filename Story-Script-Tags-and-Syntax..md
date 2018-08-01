@@ -25,7 +25,7 @@ Story Script began with the intention of creating a scriptable dialogue system t
 > How is your day today? <br />
 > (choice choiceName: It's great! @link:node1@) <br />
 > (choice alsoValidChoiceName: It's Terrible! @link:node2@) <br />
-> (choice youCanCallTheseWhateverYouWant: Don't talk to me, peasant! @link:node1@) <br />
+> (choice youCanCallTheseWhateverYouWant: Don't talk to me, peasant! @link:exit@) <br />
 > [/]
 
 # Tag Descriptions
