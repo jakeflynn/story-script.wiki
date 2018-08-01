@@ -16,8 +16,8 @@ Story Script began with the intention of creating a scriptable dialogue system t
 > [/]
 
 #### Metadata stores variables in JSON syntax and is denoted with {}
-> [dialogue] {name:"John", mood:"intrigued"}
->            Hello, I am intrigued according to the metadata.
+> [dialogue] {name:"John", mood:"intrigued"} <br />
+>            Hello, I am intrigued according to the metadata. <br />
 > [/]
 
 
