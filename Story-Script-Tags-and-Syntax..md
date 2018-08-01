@@ -9,3 +9,7 @@ Dialogue tags are used to create chunks of exposition to relay to the user. They
 Prompt tags are an essential way to receive input from the user in the form of multiple choice dialogues. Choices are denoted with a special syntax covered in the appropriate section. In the unity plugin, prompts are not queued by default as the majority of them will be called from the branch system.
 
 ### [wait] ... [/]
+Wait tags tell the parser to halt execution of the queue until told to start again. In the unity plugin, resuming is achieved by calling Next() on the StoryEngine object. 
+
+### [branch] ... [/]
+Branch tags are used to enter the branch and node specified in the metadata. These are good for revisiting nodes in the branch system without scripting them again.
