@@ -5,9 +5,9 @@ Story Script began with the intention of creating a scriptable dialogue system t
 > [alert] This is an alert [/]
 
 #### Multiple Lines are allowed
-[alert]<br />
-This is also an alert<br />
-[/]
+> [alert]<br />
+> This is also an alert<br />
+> [/]
 
 
 # Tag Descriptions
