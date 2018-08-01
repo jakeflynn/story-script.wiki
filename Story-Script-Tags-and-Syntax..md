@@ -20,6 +20,13 @@ Story Script began with the intention of creating a scriptable dialogue system t
 >            Hello, I am intrigued according to the metadata. <br />
 > [/]
 
+#### Choices are nested inside prompt tags, carry links to other nodes and are denoted like so:
+> [prompt] {name:"John", branch:"b1", id:"root"}<br />
+> How is your day today? <br />
+> (choice choiceName: It's great! @link:node1@) <br />
+> (choice alsoValidChoiceName: It's Terrible! @link:node2@) <br />
+> (choice youCanCallTheseWhateverYouWant: Don't talk to me, peasant! @link:node1@) <br />
+> [/]
 
 # Tag Descriptions
 ### [alert] ... [/]
