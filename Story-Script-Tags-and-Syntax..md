@@ -1,3 +1,5 @@
+# Syntax
+
 # Tag Descriptions
 ### [alert] ... [/]
 Alert tags are intended to create system messages. In the unity plugin, alert tags spawn a message box with a solitary confirmation button.
